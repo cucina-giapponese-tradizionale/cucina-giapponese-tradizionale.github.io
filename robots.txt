@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cucina-giapponese-tradizionale.github.io/sitemap.xml

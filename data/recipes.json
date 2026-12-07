@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "brodo-paitan",
+    "title": "Brodo paitan",
+    "subtitle": "Maiale e pollo",
+    "description": "Un brodo corposo per il ramen, ottenuto con una lunga bollitura vigorosa.",
+    "time": "6–8 ore di cottura",
+    "note": "Più 10 minuti di sbianchitura e il tempo per pulire le ossa e portare l’acqua a bollore.",
+    "cover": "paitan-bollitura.webp",
+    "cover_alt": "Brodo paitan durante la bollitura",
+    "ingredients": [
+      ["1,1 kg", "Ossa di maiale"],
+      ["800 g", "Carcasse di pollo senza interiora"],
+      ["500 g", "Costine di maiale carnose"],
+      ["4 l", "Acqua, più quella per sbianchire e per i rabbocchi"],
+      ["2", "Gambi verdi di cipollotto"],
+      ["30 g", "Zenzero"],
+      ["Circa 5", "Spicchi d’aglio"],
+      ["½", "Cipolla abbrustolita"]
+    ],
+    "steps": [
+      {"title": "Sbianchisci ossa e carcasse", "text": "Metti le ossa di maiale e le carcasse di pollo in abbondante acqua. Porta a bollore, fai bollire per 10 minuti e scarta l’acqua.", "photos": [["paitan-ossa.webp", "Ossa di maiale e carcasse di pollo prima della sbianchitura"], ["paitan-sbianchitura.webp", "Schiuma e impurità durante la sbianchitura"]]},
+      {"title": "Pulisci e riparti con acqua nuova", "text": "Rimuovi il sangue coagulato dalle ossa e dalle carcasse. Rimettile in pentola, aggiungi le costine carnose e copri con 4 litri d’acqua. Porta a bollore e rimuovi le impurità che affiorano.", "photos": [["paitan-acqua.webp", "Ossa pulite e costine coperte con acqua nuova"]]},
+      {"title": "Bolli vigorosamente", "text": "Prosegui la cottura per 6–8 ore, con il coperchio parzialmente aperto per limitare l’evaporazione. Mescola ogni 30 minuti. Aggiungi acqua bollente quando serve per mantenere le ossa coperte.", "photos": [["paitan-bollitura.webp", "Il brodo diventa opaco durante la bollitura vigorosa"], ["paitan-coperchio.webp", "Pentola parzialmente coperta durante la cottura"]]},
+      {"title": "Aggiungi gli aromi nell’ultima ora", "text": "Circa un’ora prima della fine, aggiungi i gambi verdi di cipollotto tagliati a pezzi, lo zenzero affettato, l’aglio e la mezza cipolla abbrustolita. Continua a bollire vigorosamente fino al termine della cottura.", "photos": [["paitan-aromi.webp", "Cipollotto, zenzero e aglio preparati per il brodo"], ["paitan-cipolla.webp", "Mezza cipolla abbrustolita in padella"]]},
+      {"title": "Filtra il brodo", "text": "A fine cottura, passa il brodo attraverso un colino per separarlo da ossa, carne e aromi.", "photos": []}
+    ]
+  },
+  {
+    "slug": "ichiban-dashi",
+    "title": "Ichiban dashi",
+    "subtitle": "Kombu e katsuobushi",
+    "description": "La prima estrazione di kombu e katsuobushi: un brodo leggero e profumato.",
+    "time": "30 min di ammollo + 1–2 min di infusione",
+    "note": "Aggiungi il tempo necessario per scaldare l’acqua.",
+    "cover": "dashi-katsuobushi.webp",
+    "cover_alt": "Katsuobushi aggiunto all’acqua per preparare il dashi",
+    "ingredients": [["3 l", "Acqua"], ["30 g", "Alga kombu"], ["40 g", "Katsuobushi"]],
+    "steps": [
+      {"title": "Metti in ammollo il kombu", "text": "Immergi 30 g di alga kombu in 3 litri d’acqua fredda e lascia in ammollo per 30 minuti.", "photos": [["dashi-kombu-ai.webp", "Alga kombu immersa nell’acqua", "Kombu aggiunto alla foto con AI."]]},
+      {"title": "Scalda e rimuovi il kombu", "text": "Scalda l’acqua con il kombu fino a 60 °C. Togli l’alga, poi porta l’acqua a bollore.", "photos": [["dashi-acqua.webp", "Acqua riscaldata dopo la rimozione del kombu"]]},
+      {"title": "Lascia in infusione il katsuobushi", "text": "Spegni il fuoco e aggiungi 40 g di katsuobushi. Lascia in infusione per 1–2 minuti.", "photos": [["dashi-katsuobushi.webp", "Fiocchi di katsuobushi appena aggiunti all’acqua"]]},
+      {"title": "Filtra", "text": "Passa il dashi attraverso un colino a maglia fine per separare il liquido dai fiocchi di katsuobushi.", "photos": []}
+    ]
+  }
+]
